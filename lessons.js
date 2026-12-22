@@ -2,6 +2,16 @@
 var LESSONS=[
  {
   "en": "Three parts of a color",
+  "intro": [
+   [
+    "Welcome! Here you will learn to see color and talk about it in English and Chinese.",
+    "欢迎！在这里，你会学习看颜色，并用英文和中文谈颜色。"
+   ],
+   [
+    "This lesson is about the three parts of every color: hue, value and chroma.",
+    "这一课讲每种颜色的三个部分：色相、明度和彩度。"
+   ]
+  ],
   "say": {
    "0": [
     [
@@ -171,42 +181,20 @@ var LESSONS=[
     "画家调和三种颜色。"
    ]
   ],
-  "game": "match",
-  "paint": {
-   "en": "One red, three changes",
-   "zh": "一种红，三次变化",
-   "need": "Red, white, black and green paint, a brush, paper",
-   "needZh": "红、白、黑、绿颜料，画笔，纸",
-   "steps": [
-    [
-     "Paint one square with pure red.",
-     "用纯红画一个方块。"
-    ],
-    [
-     "Add white to the red. The value goes up.",
-     "红里加白，明度升高。"
-    ],
-    [
-     "Add a little black to fresh red. The value goes down.",
-     "新的红里加一点黑，明度降低。"
-    ],
-    [
-     "Add a little green to fresh red. The red becomes grayer, so the chroma goes down.",
-     "新的红里加一点绿，红变灰，彩度降低。"
-    ],
-    [
-     "Write what changed under each square.",
-     "在每个方块下写出什么改变了。"
-    ]
-   ]
-  },
-  "look": [
-   "Find three blue things at home. Which is lightest? Which is grayest?",
-   "在家里找三样蓝色的东西。哪个最亮？哪个最灰？"
-  ]
+  "game": "match"
  },
  {
   "en": "The hue circle",
+  "intro": [
+   [
+    "There are so many colors. How can we put them in order?",
+    "颜色那么多，怎样给它们排队呢？"
+   ],
+   [
+    "In this lesson, you will bend the rainbow into a circle and meet ten hue families.",
+    "这一课，你会把彩虹弯成圆环，认识十个色相家族。"
+   ]
+  ],
   "say": {
    "0": [
     [
@@ -372,38 +360,20 @@ var LESSONS=[
     "把黄色放在中间。"
    ]
   ],
-  "game": "hues",
-  "paint": {
-   "en": "Make a ten-hue circle",
-   "zh": "画十色相环",
-   "need": "Red, yellow, green, blue and purple paint, a round plate to trace",
-   "needZh": "红、黄、绿、蓝、紫颜料，一个可以描边的圆盘",
-   "steps": [
-    [
-     "Trace the plate and mark ten spaces, like a clock with ten numbers.",
-     "沿盘子画圆，标出十个位置，像有十个数字的钟。"
-    ],
-    [
-     "Paint red, yellow, green, blue and purple in every second space.",
-     "每隔一个位置，画上红、黄、绿、蓝、紫。"
-    ],
-    [
-     "Mix two neighbors for each empty space.",
-     "用两边的颜色调出每个空位的颜色。"
-    ],
-    [
-     "Write the short names: R, YR, Y, GY, G, BG, B, PB, P, RP.",
-     "写上短名称：R、YR、Y、GY、G、BG、B、PB、P、RP。"
-    ]
-   ]
-  },
-  "look": [
-   "Open a closet or a pencil case. Put ten things in hue order.",
-   "打开衣柜或笔袋，把十样东西按色相顺序排好。"
-  ]
+  "game": "hues"
  },
  {
   "en": "Value: light and dark",
+  "intro": [
+   [
+    "Why can you still understand a black-and-white photo?",
+    "为什么黑白照片你也看得懂？"
+   ],
+   [
+    "This lesson is about value: how light or dark a color is.",
+    "这一课讲明度：颜色有多亮或多暗。"
+   ]
+  ],
   "say": {
    "0": [
     [
@@ -584,35 +554,7 @@ var LESSONS=[
     "变亮一级。"
    ]
   ],
-  "game": "value",
-  "paint": {
-   "en": "A nine-step gray scale",
-   "zh": "九级灰度标尺",
-   "need": "Black and white paint, a strip of paper with nine boxes",
-   "needZh": "黑、白颜料，画有九个格子的纸条",
-   "steps": [
-    [
-     "Paint the first box black and the last box white.",
-     "第一格画黑，最后一格画白。"
-    ],
-    [
-     "Mix a middle gray for box five.",
-     "为第五格调出中间灰。"
-    ],
-    [
-     "Fill the other boxes. Every step should look equal.",
-     "填满其他格子，每一级的差别看起来要相等。"
-    ],
-    [
-     "Hold your scale beside a leaf or a cup. Squint. Which gray matches?",
-     "把标尺放在叶子或杯子旁边，眯眼看，哪一格相配？"
-    ]
-   ]
-  },
-  "look": [
-   "Take a color photo, then change it to black and white. Which two colors became the same gray?",
-   "拍一张彩色照片，再变成黑白。哪两种颜色变成了相同的灰？"
-  ]
+  "game": "value"
  },
  {
   "en": "Chroma: strong and quiet",
