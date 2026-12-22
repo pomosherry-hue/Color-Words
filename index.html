@@ -32,6 +32,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding:8px max(5vw,16px);align-ite
 <style>
 .top{background:var(--sun);border-radius:0 0 40px 40px;padding:14px max(5vw,16px) 34px}.hi{display:grid;grid-template-columns:clamp(96px,24vw,230px) minmax(0,1fr);gap:clamp(16px,4vw,44px);align-items:center;max-width:820px}.hi .btn{margin:0 4px 8px 0}.hi h1{font-size:clamp(28px,5.5vw,46px)}#wheel{width:100%;filter:none}
 .chart{background:var(--gray);border-radius:28px;padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:20px 40px;align-items:center}
+.ax{font-weight:700;font-size:16px;margin:0 0 6px}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.more a{color:inherit;text-decoration:none;border-radius:28px;padding:24px 18px}.more b{display:block;font-size:20px;line-height:1.2}
 #ring{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-bottom:12px}#ring button{padding:0;border:0;border-radius:3px;height:46px;font-size:13px;font-weight:900;justify-content:center;color:#fff}#ring [aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
 #page{display:grid;grid-template-columns:18px repeat(10,minmax(0,1fr));gap:3px}#page button{min-height:0;padding:0;border:0;border-radius:2px;aspect-ratio:1.15}#page .on{box-shadow:0 0 0 3px var(--ink)}#page span{font-size:13px;display:grid;place-items:center}
@@ -41,7 +42,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding:8px max(5vw,16px);align-ite
 </style>
 <section class="top"><div class="in hi"><svg id="wheel" viewBox="-60 -60 120 120" aria-hidden="true"></svg><div><h1>Learn color in two languages</h1><p>Read, play with Munsell colors, then paint. 用中英文读一读、玩一玩、画一画。</p><a class="btn main" href="#lesson-1">Start lesson 1 开始第一课</a> <a class="btn" id="hcode" href="#code">Enter a code 输入兑换码</a></div></div></section>
 <section class="band"><div class="in"><h2>Six lessons 六节课</h2><div class="tiles" id="list"></div></div></section>
-<section class="band" style="padding-top:0"><div class="in"><div class="chart"><div><h2>Explore a hue 探索色相</h2><p>Tap a hue, then a chip. Up is lighter, right is stronger.</p><p>点一个色相，再点一个色块。越往上越亮，越往右越鲜明。</p><p id="read" aria-live="polite"></p><p style="font-size:15px;margin:0">Empty spaces are colors this chart cannot show. 空格是这张图显示不了的颜色。</p></div><div><div id="ring" role="group" aria-label="Choose a hue 选择色相"></div><div id="page" role="group" aria-label="Chips: value goes up, chroma goes right"></div></div></div>
+<section class="band" style="padding-top:0"><div class="in"><div class="chart"><div><h2>Explore hue, value and chroma 探索色相、明度和彩度</h2><p>Choose a hue, then tap a chip. Going up, the value is higher (lighter). Going right, the chroma is higher (stronger).</p><p>选一个色相，再点一个色块。越往上，明度越高（越亮）；越往右，彩度越高（越鲜明）。</p><p id="read" aria-live="polite"></p><p style="font-size:15px;margin:0">Empty spaces are colors this chart cannot show. 空格是这张图显示不了的颜色。</p></div><div><p class="ax">Hue 色相</p><div id="ring" role="group" aria-label="Choose a hue 选择色相"></div><p class="ax">↑ Value 明度</p><div id="page" role="group" aria-label="Chips: value goes up, chroma goes right"></div><p class="ax" style="text-align:right;margin:4px 0 0">Chroma 彩度 →</p></div></div>
 <h2 style="margin-top:36px">More practice 更多练习</h2><div class="more"><a href="#words" style="background:#cfe2f8"><b>All word cards</b>全部单词卡</a><a href="#games" style="background:#fbd3c8"><b>All games</b>全部游戏</a></div></div></section>
 </main>
 <main id="lesson" hidden>
@@ -106,7 +107,7 @@ let hue='5R',pick=C('5R',5,14);
 const drawPage=()=>{$('ring').innerHTML=H.map(h=>`<button data-h="${h}" aria-pressed="${h===hue}" aria-label="${HN[h].join(' ')}" style="background:${vivid(h).x};color:${vivid(h).v>6?'#111':'#fff'}">${h.slice(1)}</button>`).join('');
 let s='';for(let v=9;v>1;v--){s+=`<span>${v}</span>`;for(let c=2;c<21;c+=2){const x=CHIPS[hue][v][c];s+=x?`<button data-v="${v}" data-c="${c}" class="${v===pick.v&&c===pick.c?'on':''}" aria-label="${hue} ${v}/${c}" style="background:${x}"></button>`:'<span></span>'}}
 $('page').innerHTML=s+'<span></span>'+[2,4,6,8,10,12,14,16,18,20].map(c=>`<span>${c}</span>`).join('');
-$('read').innerHTML=`<b>${pick.n}</b>${HN[hue].join(' ')}, value 明度 ${pick.v}, chroma 彩度 ${pick.c}`};
+$('read').innerHTML=`<b>${pick.n}</b>Hue 色相: ${HN[hue].join(' ')}<br>Value 明度: ${pick.v}<br>Chroma 彩度: ${pick.c}`};
 $('ring').onclick=e=>{const b=e.target.closest('button');if(b){hue=b.dataset.h;pick=vivid(hue);drawPage();$('ring').querySelector('[aria-pressed=true]').focus()}};
 $('page').onclick=e=>{const b=e.target.closest('button');if(b){pick=C(hue,+b.dataset.v,+b.dataset.c);drawPage();$('page').querySelector('.on').focus()}};
 const strip=i=>[
