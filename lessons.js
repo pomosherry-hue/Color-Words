@@ -439,6 +439,14 @@ var LESSONS=[
   "t": [],
   "words": [],
   "locked": true
+ },
+ {
+  "en": "Color and feelings",
+  "zh": "颜色与感受",
+  "game": "mood",
+  "t": [],
+  "words": [],
+  "locked": true
  }
 ];
 if(typeof module!=="undefined")module.exports=LESSONS;
