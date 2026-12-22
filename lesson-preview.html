@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color Words 颜色的语言</title>
+<meta name="claude:search" content="A bilingual English and Chinese color theory course for middle school students. Seven lessons on the Munsell color system, listed across the top, each on one page with English sentences, Chinese translations, new words, a color game and a painting activity. A bottom bar jumps to words, play and paint. Lessons 1 to 3 are free, and a code opens lessons 4 to 7. Sunny yellow header, cream pages, rounded cards and an illustration for every lesson, with color chips on neutral gray. Also known as a Munsell color lesson, color theory website or English-Chinese art class.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" media="print" onload="this.media='all'">
+<meta name="description" content="Bilingual English and Chinese color lessons for middle school, with Munsell colors, games and painting. 中英双语色彩课。">
+<meta property="og:title" content="Color Words 颜色的语言"><meta property="og:description" content="Bilingual color lessons for middle school. 中英双语色彩课。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f7cc5c'/%3E%3Ccircle cx='12' cy='13' r='6' fill='%23e3283d'/%3E%3Ccircle cx='21' cy='14' r='5' fill='%232f74d0'/%3E%3Ccircle cx='16' cy='22' r='5' fill='%2316834f'/%3E%3C/svg%3E">
+<style>
+/* Picture-book look: sunny header, cream pages, white rounded cards, brown ink. Neutral gray only behind Munsell chips. One palette in both themes. */
+:root{color-scheme:light;--page:#fdf6e8;--bg:#fff;--sun:#f7cc5c;--ink:#38291b;--soft:#6d5a46;--line:#eee0c6;--red:#c23a2e;--btn:#38291b;--btnt:#ffdc7d;--gray:#c8c8c8;--ac:#df4a3c;--tint:#fde2d9}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:104px}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 "Nunito","PingFang SC","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}.in{max-width:1080px;margin:auto}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 10px;font-weight:900}h2{font-size:clamp(25px,4vw,34px);line-height:1.15;margin:0 0 14px;font-weight:900}h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:66ch}.zh{color:var(--soft)}
+button,.btn{font:700 16px/1.2 inherit;font-family:inherit;min-height:44px;padding:10px 16px;border:2px solid var(--btn);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.main{background:var(--btn);color:var(--btnt)}:focus-visible{outline:3px solid var(--red);outline-offset:3px}[aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.say{min-height:44px;width:44px;padding:0;border:0;justify-content:center;flex:none;vertical-align:middle}.say svg{width:32px;height:32px;padding:7px;border-radius:50%;background:var(--sun);fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding:8px max(5vw,16px);align-items:center;background:var(--sun)}nav a{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:700}nav a:first-child{font-weight:900;margin-right:auto}nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:6px}
+#len:focus{outline:none}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.card{background:var(--bg);border-radius:28px;box-shadow:0 4px 18px #b98a3a26;padding:clamp(16px,3vw,24px)}body{padding-bottom:104px}
+#bar{position:fixed;z-index:5;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));width:min(560px,calc(100% - 24px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:6px;border:0;border-radius:32px;background:var(--bg);box-shadow:0 4px 22px #6d4a1040}
+#bar button{border:0;min-height:0;display:grid;justify-items:center;gap:1px;padding:7px 2px;border-radius:26px;font-size:14px;line-height:1.25;font-weight:700;text-align:center}#bar button[aria-current]{background:var(--btn);color:var(--btnt);text-decoration:none}#bar svg,.heart svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.heart{border:0;padding:0;width:44px;justify-content:center;flex:none}.heart[aria-pressed=true]{background:none;color:var(--red)}.heart[aria-pressed=true] svg{fill:currentColor}
+</style></head><body>
+<nav aria-label="Site"><a href="#home">Color Words 颜色的语言</a><a href="#saved">Saved 收藏</a></nav>
+<style>#tabs{position:sticky;top:0;z-index:4;background:var(--sun);padding:4px max(3vw,8px) 8px}#tabs div{max-width:820px;margin:auto;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px}#tabs a{display:block;margin:0;color:inherit;text-decoration:none;text-align:center;font-size:13px;line-height:1.3;font-weight:700;padding:6px 0;border-radius:14px}#tabs b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 3px;border-radius:50%;color:#fff;font-size:18px;border:3px solid #fff}#tabs a[aria-current]{background:#fff;text-decoration:none}</style>
+<nav id="tabs" aria-label="Lessons" style="display:block"><div></div></nav>
+<main id="home">
+<style>
+.top{background:var(--sun);border-radius:0 0 40px 40px;padding:14px max(5vw,16px) 34px}.hi{display:grid;grid-template-columns:clamp(96px,24vw,230px) minmax(0,1fr);gap:clamp(16px,4vw,44px);align-items:center;max-width:820px}.hi .btn{margin:0 4px 8px 0}.hi h1{font-size:clamp(28px,5.5vw,46px)}#wheel{width:100%;filter:none}
+.chart{background:var(--gray);border-radius:28px;padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:20px 40px;align-items:center}
+.ax{font-weight:700;font-size:16px;margin:0 0 6px}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.more a{color:inherit;text-decoration:none;border-radius:28px;padding:24px 18px}.more b{display:block;font-size:20px;line-height:1.2}
+#ring{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-bottom:12px}#ring button{padding:0;border:0;border-radius:3px;height:46px;font-size:13px;font-weight:900;justify-content:center;color:#fff}#ring [aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+#page{display:grid;grid-template-columns:18px repeat(10,minmax(0,1fr));gap:3px}#page button{min-height:0;padding:0;border:0;border-radius:2px;aspect-ratio:1.15}#page .on{box-shadow:0 0 0 3px var(--ink)}#page span{font-size:13px;display:grid;place-items:center}
+#read{font-size:18px;margin:12px 0 0;min-height:56px}#read b{font-size:24px;display:block}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tiles>div{position:relative;background:var(--bg);border-radius:28px;padding:8px 8px 12px;box-shadow:0 4px 18px #b98a3a26}.tiles h3,.tiles p{padding:0 8px}.tiles .pic{display:block;aspect-ratio:4/3;border-radius:22px;overflow:hidden;margin-bottom:10px}.pic svg,.pic img{width:100%;height:100%;display:block;object-fit:cover;object-position:0 50%}#lpic figure{margin:0}.cap{font-size:15px;margin:-6px 0 10px}.tag{position:absolute;left:16px;top:16px;color:#fff;font-weight:900;font-size:14px;padding:3px 11px;border-radius:99px}.tiles .heart{position:absolute;right:16px;top:14px;background:var(--bg)!important;border-radius:50%}.tiles p{margin-bottom:4px}.tiles a{color:inherit;text-decoration:none;display:block}.tiles i{display:grid;grid-template-columns:repeat(5,1fr);height:92px;margin-bottom:12px;border-radius:14px;overflow:hidden}.tiles a:hover h3{text-decoration:underline}.tiles small{color:var(--red);font-size:15px;font-weight:700}
+@media(max-width:760px){.chart{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.tiles i{height:70px}}
+</style>
+<section class="top"><div class="in hi"><svg id="wheel" viewBox="-60 -60 120 120" aria-hidden="true"></svg><div><h1>Learn color in two languages</h1><p>Read, play with Munsell colors, then paint. 用中英文读一读、玩一玩、画一画。</p><a class="btn main" href="#lesson-1">Start lesson 1 开始第一课</a> <a class="btn" id="hcode" href="#code">Enter a code 输入兑换码</a></div></div></section>
+<section class="band"><div class="in"><h2>Seven lessons 七节课</h2><div class="tiles" id="list"></div></div></section>
+<section class="band" style="padding-top:0"><div class="in"><div class="chart"><div><h2>Explore hue, value and chroma 探索色相、明度和彩度</h2><p>Choose a hue, then tap a chip. Going up, the value is higher (lighter). Going right, the chroma is higher (stronger).</p><p>选一个色相，再点一个色块。越往上，明度越高（越亮）；越往右，彩度越高（越鲜明）。</p><p id="read" aria-live="polite"></p><p style="font-size:15px;margin:0">Empty spaces are colors this chart cannot show. 空格是这张图显示不了的颜色。</p></div><div><p class="ax">Hue 色相</p><div id="ring" role="group" aria-label="Choose a hue 选择色相"></div><p class="ax">↑ Value 明度</p><div id="page" role="group" aria-label="Chips: value goes up, chroma goes right"></div><p class="ax" style="text-align:right;margin:4px 0 0">Chroma 彩度 →</p></div></div>
+<h2 style="margin-top:36px">More practice 更多练习</h2><div class="more"><a href="#words" style="background:#cfe2f8"><b>All word cards</b>全部单词卡</a><a href="#games" style="background:#fbd3c8"><b>All games</b>全部游戏</a></div></div></section>
+</main>
+<main id="lesson" hidden>
+<style>
+.sent{margin:0;padding:12px 0;border-top:2px dotted var(--line)}.sent:first-child{border:0}.sent .en{font-size:20px;line-height:1.4;font-weight:700;margin:0}.sent .zh{margin:2px 0 0}.nogloss .zh,.nogloss .z{display:none}#art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end}#art:not(:empty){margin:8px 0 20px}#art figure{margin:0}#art img{width:100%;display:block;border-radius:14px}#art figcaption{font-size:15px;line-height:1.45;margin-top:8px;color:var(--soft)}#art b{font-size:18px;color:var(--ink)}#art .cap{grid-column:1/-1}@media(max-width:560px){#art{grid-template-columns:minmax(0,1fr)}}
+#lhead{background:var(--tint);border-radius:0 0 40px 40px;padding:16px max(5vw,16px) 24px}#lpic{height:clamp(190px,34vw,300px);border-radius:28px;overflow:hidden;margin-bottom:14px}#lheart .heart{background:#fff!important;border-radius:50%}main#lesson .card>h2,main#lesson .card>.row h2{display:flex;align-items:center;gap:10px}main#lesson .card>h2::before,main#lesson .card>.row h2::before{content:"";flex:none;width:14px;height:28px;border-radius:7px;background:var(--ac)}li::marker{color:var(--ac)!important}#game{background:var(--gray);border-radius:22px;padding:16px;color:#1c1c1c}#game .zh{color:#3a3a3a}#game input{accent-color:#38291b}
+#s-read,#s-words,#s-play,#s-paint{margin-bottom:16px}#text .sent:last-child{margin:0}
+.sent{break-inside:avoid}
+.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}.word{border-top:2px dotted var(--line);padding:14px 0}.word h3{font-size:23px;display:flex;align-items:center;gap:4px;margin:0;flex-wrap:wrap}.word p{margin:0}.word .m{font-size:18px}.hidezh .word .z{visibility:hidden}.word em{font-style:normal;font-size:15px;color:var(--soft);font-weight:400}
+.swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 18px;max-width:640px;border-radius:16px;overflow:hidden}.swatches div{height:150px;padding:10px;font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chips button{width:64px;height:64px;border:0;border-radius:12px;padding:0;justify-content:center;font-size:15px;color:#fff}.chips button:disabled{cursor:default}.msg{min-height:54px;font-weight:700;margin:12px 0}
+.ctl{display:grid;gap:10px;max-width:640px}.ctl label{display:grid;grid-template-columns:130px minmax(0,1fr) 44px;align-items:center;gap:10px;font-weight:700}input[type=range]{width:100%;height:44px;accent-color:var(--red)}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:44px}ol{margin:0;padding-left:26px}li{margin-bottom:12px;padding-left:4px}li::marker{font-weight:900;color:var(--red)}li span{display:block;color:var(--soft)}
+
+@media(max-width:760px){.words,.two{grid-template-columns:minmax(0,1fr)}.ctl label{grid-template-columns:92px minmax(0,1fr) 34px}}
+</style>
+<div id="lhead"><div class="in" style="max-width:820px"><div class="pic" id="lpic"></div><p class="cap" id="lcap"></p><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div><p id="lnum" style="font-weight:700;margin:0"></p><h1 id="len" tabindex="-1" style="font-size:clamp(26px,5vw,36px);margin:2px 0"></h1><p id="lzh" style="margin:0;font-size:19px"></p></div><span id="lheart"></span></div></div></div>
+<section class="band" style="padding-top:4px"><div class="in" style="max-width:820px"><div class="card" id="s-read" style="margin-top:16px"><div class="row" style="justify-content:space-between;margin-bottom:18px"><h2 style="margin:0">Read 读一读</h2><button id="gloss" aria-pressed="true">Chinese 中文</button></div><div id="art"></div><div id="text"></div></div>
+<div class="card" id="s-words"><h2>New words 生词</h2><div class="words" id="lwords"></div></div>
+<div class="card" id="s-play"><h2 id="gtitle"></h2><div id="lgame"></div></div>
+<div class="card" id="s-paint"><h2 id="ptitle"></h2><p id="pneed"></p><ol id="psteps"></ol><h2 style="margin-top:28px">Look around 看一看</h2><p id="look"></p><p id="lookzh" class="zh"></p></div>
+<div class="row" id="next" style="justify-content:space-between;margin-top:16px"></div></div></section>
+</main>
+<main id="code" hidden>
+<style>#code .card{max-width:560px;margin:0 auto;text-align:center}#code .pic{height:210px;border-radius:22px;overflow:hidden;margin-bottom:18px}#code form{display:grid;gap:12px;margin-top:16px}#code input{font:700 20px/1.2 inherit;font-family:inherit;letter-spacing:.04em;text-align:center;text-transform:uppercase;width:100%;min-height:54px;border:2px solid var(--ink);border-radius:16px;background:var(--page);color:var(--ink);padding:8px}#code input::placeholder{color:#8a745c}#code p{margin-inline:auto}#cmsg{min-height:52px;font-weight:700;margin-top:12px}.lock{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);vertical-align:middle}.lock svg{width:14px;height:14px;fill:none;stroke:var(--sun);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<section class="band"><div class="in"><div class="card"><div class="pic" id="cpic"></div><h1 id="ctitle" tabindex="-1" style="font-size:30px;outline:0"></h1><p id="ctext"></p>
+<form id="cform"><label for="cin" style="font-weight:700">Your code 兑换码</label><input id="cin" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="CW-XXXX-XXXX-XXXX"><button class="main" id="cgo" style="justify-content:center">Open lessons 4 to 7 打开第 4–7 课</button></form><p id="cmsg" aria-live="polite"></p><a class="btn" href="#home">Back to free lessons 回到免费课程</a></div></div></section></main>
+<main id="words" hidden>
+<style>#deck{max-width:560px;margin:0 auto 16px;min-height:330px;display:flex;flex-direction:column;justify-content:center;text-align:center;position:relative}#deck h2{font-size:clamp(40px,9vw,56px);margin:0}#deck p{margin:6px auto}#deck .heart{position:absolute;right:12px;top:12px}#deck .row{justify-content:center;margin-top:12px}#pickl{overflow-x:auto;flex-wrap:nowrap;padding:3px 3px 10px;margin-bottom:8px}#pickl button{flex:none}</style>
+<section class="band field"><div class="in"><h1>Word cards 单词卡</h1><div class="row" id="pickl" role="group" aria-label="Choose a lesson"></div><div class="card" id="deck" aria-live="polite"></div><div class="row" style="justify-content:center"><button id="prev">Back 上一个</button><span id="count" style="font-weight:700;min-width:64px;text-align:center"></span><button class="main" id="nextw">Next 下一个</button></div></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Word list 生词表</h2><button id="cover" aria-pressed="false">Cover Chinese 遮住中文</button><div class="card" id="book" style="margin-top:16px"></div></div></section></main>
+<main id="games" hidden><section class="band field"><div class="in"><h1>Games 小游戏</h1><p>Pick a game and play. 选一个游戏玩一玩。</p><div class="tiles" id="glist"></div></div></section></main>
+<main id="play" hidden><section class="band field"><div class="in" style="max-width:820px"><a class="btn" href="#games">All games 全部游戏</a><div class="card" style="margin-top:14px"><h2 id="pgtitle" tabindex="-1" style="outline:0"></h2><div id="pgame"></div></div></div></section></main>
+<main id="saved" hidden><section class="band field"><div class="in"><h1>Saved 收藏</h1><p id="none">Tap a heart on a lesson or a word to keep it here. 点一下课程或生词上的心，就会收藏在这里。</p><div class="tiles" id="slist"></div><div class="card words" id="swords" style="margin-top:16px"></div><p style="font-size:15px;margin-top:16px">Saved on this device only. 只保存在这台设备上。</p></div></section></main>
+<nav id="bar" aria-label="This lesson"><button data-j="s-read"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></svg>Read<br>阅读</button><button data-j="s-words"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7V4h14v12h-3M3 8h14v12H3z"/></svg>Words<br>生词</button><button data-j="s-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 13h7v7h-7zM13 4h7v7h-7zM4 13h7v7H4z"/></svg>Play<br>游戏</button><button data-j="s-paint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3 10 13l2 2L21 5zM9 14c-3 0-3 3-6 5 4 2 9 1 8-3z"/></svg>Paint<br>画画</button></nav>
+<footer class="band field"><div class="in"><p>Chips are calculated from Munsell renotation data and shown in sRGB. Screens differ, so check important colors against a printed Munsell chart.</p><p class="zh">色块由孟塞尔重新标定数据换算为 sRGB。每块屏幕都有差别，重要的颜色请对照印刷色卡。</p><p>晨霞子</p></div></footer>
+<script src="chips.js"></script><script src="lessons.js"></script><script src="covers.js"></script><script src="locked.js"></script>
+<script>{
+const $=i=>document.getElementById(i),H=['5R','5YR','5Y','5GY','5G','5BG','5B','5PB','5P','5RP'],
+HN={'5R':['Red','红'],'5YR':['Yellow-red','黄红'],'5Y':['Yellow','黄'],'5GY':['Green-yellow','绿黄'],'5G':['Green','绿'],'5BG':['Blue-green','蓝绿'],'5B':['Blue','蓝'],'5PB':['Purple-blue','紫蓝'],'5P':['Purple','紫'],'5RP':['Red-purple','红紫']},
+max=(h,v)=>Math.max(...Object.keys(CHIPS[h][v]).map(Number)),
+C=(h,v,c)=>{c=Math.min(c,max(h,v));return{h,v,c,x:CHIPS[h][v][c],n:`${h} ${v}/${c}`}},
+rnd=n=>Math.floor(Math.random()*n),shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},
+store={get:k=>{try{return JSON.parse(localStorage.getItem('cw-'+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem('cw-'+k,JSON.stringify(v))}catch(e){}}},
+vivid=h=>{let b=C(h,5,20);for(let v=3;v<9;v++){const k=C(h,v,20);if(k.c>b.c)b=k}return b};
+const voice='speechSynthesis'in window,say=t=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-CA';u.rate=.85;speechSynthesis.speak(u)}catch(e){}},
+sayBtn=t=>voice?`<button class="say" data-say="${t.replace(/"/g,'&quot;')}" aria-label="Listen: ${t.replace(/"/g,'&quot;')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l6 5V4L8 9zM18 9q2 3 0 6"/></svg></button>`:'';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
+let fav=store.get('fav')||[];const heart=(k,t)=>`<button class="heart" data-fav="${k}" aria-pressed="${fav.includes(k)}" aria-label="Save ${t} 收藏"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C5 15 3 12 3 8.500a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1C21 12 19 15 12 20z"/></svg></button>`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fav]');if(!b)return;const k=b.dataset.fav;fav=fav.includes(k)?fav.filter(x=>x!==k):[...fav,k];store.set('fav',fav);document.querySelectorAll('[data-fav]').forEach(x=>x.setAttribute('aria-pressed',fav.includes(x.dataset.fav)));if(!$('saved').hidden)drawSaved()});
+const LOCK='<span class="lock" role="img" aria-label="Needs a code 需要兑换码"><svg viewBox="0 0 24 24"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span>';
+let ALL=LESSONS.flatMap((l,i)=>l.words.map(w=>({w,i})));
+const b64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0)),dec=async(raw,t)=>{const b=b64(t),k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},k,b.slice(12)))},
+openWith=async key=>{const full=JSON.parse(new TextDecoder().decode(await dec(key,LOCKED.data)));full.forEach((l,i)=>{LESSONS[LOCKED.free+i]=l});ALL=LESSONS.flatMap((l,i)=>l.words.map(w=>({w,i})))},
+clean=t=>t.replace(/[\uFF01-\uFF5E]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).toUpperCase().replace(/[^A-Z0-9]/g,''),
+tryCode=async t=>{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(clean(t)),'PBKDF2',false,['deriveBits']),d=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(LOCKED.salt),iterations:LOCKED.iter},k,384)),w=LOCKED.keys[[...d.slice(0,16)].map(x=>x.toString(16).padStart(2,'0')).join('')];if(!w)return false;const key=await dec(d.slice(16),w);await openWith(key);store.set('key',btoa(String.fromCharCode(...key)));return true},
+locked=()=>LESSONS.some(l=>l.locked);
+const wordHTML=w=>`<div class="word"><h3>${w[0]} <em>${w[3]}</em>${sayBtn(w[0]+'. '+w[4])}${heart('w-'+w[0],w[0])}</h3><p class="m z">${w[1]} <span class="zh">${w[2]}</span></p><p>${w[4]}</p><p class="zh z">${w[5]}</p></div>`;
+
+// home: hue page explorer
+let hue='5R',pick=C('5R',5,14);
+const drawPage=()=>{$('ring').innerHTML=H.map(h=>`<button data-h="${h}" aria-pressed="${h===hue}" aria-label="${HN[h].join(' ')}" style="background:${vivid(h).x};color:${vivid(h).v>6?'#111':'#fff'}">${h.slice(1)}</button>`).join('');
+let s='';for(let v=9;v>1;v--){s+=`<span>${v}</span>`;for(let c=2;c<21;c+=2){const x=CHIPS[hue][v][c];s+=x?`<button data-v="${v}" data-c="${c}" class="${v===pick.v&&c===pick.c?'on':''}" aria-label="${hue} ${v}/${c}" style="background:${x}"></button>`:'<span></span>'}}
+$('page').innerHTML=s+'<span></span>'+[2,4,6,8,10,12,14,16,18,20].map(c=>`<span>${c}</span>`).join('');
+$('read').innerHTML=`<b>${pick.n}</b>Hue 色相: ${HN[hue].join(' ')}<br>Value 明度: ${pick.v}<br>Chroma 彩度: ${pick.c}`};
+$('ring').onclick=e=>{const b=e.target.closest('button');if(b){hue=b.dataset.h;pick=vivid(hue);drawPage();$('ring').querySelector('[aria-pressed=true]').focus()}};
+$('page').onclick=e=>{const b=e.target.closest('button');if(b){pick=C(hue,+b.dataset.v,+b.dataset.c);drawPage();$('page').querySelector('.on').focus()}};
+const strip=i=>[
+()=>[C('5R',5,18),C('5R',7,8),C('5R',3,8),C('5R',5,6),C('5R',5,2)],()=>['5R','5Y','5G','5B','5P'].map(vivid),()=>[2,4,5,7,9].map(v=>({x:CHIPS.N[v]})),
+()=>[2,4,6,8,12].map(c=>C('5PB',5,c)),()=>[C('5PB',4,10),C('5PB',4,4),{x:CHIPS.N[5]},C('5YR',5,4),C('5YR',6,12)],()=>[C('5P',3,4),C('5PB',5,4),C('5B',7,4),C('5RP',8,4),C('5R',5,18)],()=>[C('5PB',7,4),C('5B',8,2),C('5R',5,14),C('5P',3,4),C('5Y',7,10)]][i]().map(k=>`<b style="background:${k.x}"></b>`).join('');
+const lessonTile=(l,i)=>`<div><a href="#lesson-${i+1}"><span class="pic">${COVERS[i]()}</span><span class="tag" style="background:${AC[i][0]}">Lesson ${i+1} · 第${i+1}课</span><h3>${l.en}</h3><p class="zh">${l.zh}</p></a>${l.locked?`<span class="heart" style="display:grid;place-items:center;height:44px">${LOCK}</span>`:heart('l-'+(i+1),l.en)}</div>`,drawList=()=>{$('list').innerHTML=LESSONS.map(lessonTile).join('')},
+drawSaved=()=>{const w=ALL.filter(a=>fav.includes('w-'+a.w[0]));$('slist').innerHTML=LESSONS.map((l,i)=>fav.includes('l-'+(i+1))?lessonTile(l,i):'').join('');$('swords').innerHTML=w.map(a=>wordHTML(a.w)).join('');$('swords').hidden=!w.length;$('none').hidden=!!fav.length};
+const lessonGame={l:0},mount=(host,n)=>{$('lgame').innerHTML=$('pgame').innerHTML='';const box=document.createElement('div');box.id='game';$(host).append(box);const g=GAMES[LESSONS[n-1].game];$(host==='pgame'?'pgtitle':'gtitle').textContent=g[0];g[1](box)};
+let ls=0,wi=0,open=false;const drawGames=()=>{$('glist').innerHTML=LESSONS.map((l,i)=>`<div><a href="#game-${i+1}"><i style="border:12px solid var(--gray);height:110px">${strip(i)}</i><h3>${GAMES[l.game][0]} ${l.locked?LOCK:''}</h3></a></div>`).join('')};
+const drawBook=()=>{$('book').innerHTML=LESSONS.map((l,i)=>`<h2 style="margin-top:${i?32:0}px">${i+1}. ${l.en} ${l.zh}</h2>${l.locked?`<a class="btn" href="#lesson-${i+1}">${LOCK} Enter a code 输入兑换码</a>`:`<div class="words">${l.words.map(wordHTML).join('')}</div>`}`).join('')};
+const drawDeck=()=>{const d=ALL.filter(a=>!ls||a.i===ls-1);wi=(wi+d.length)%d.length;const w=d[wi].w;$('count').textContent=`${wi+1} / ${d.length}`;
+$('pickl').innerHTML=['All 全部',...LESSONS.map((l,i)=>l.locked?'':`Lesson ${i+1}`)].map((t,i)=>t?`<button data-l="${i}" aria-pressed="${i===ls}">${t}</button>`:'').join('');
+$('deck').innerHTML=`${heart('w-'+w[0],w[0])}<h2>${w[0]}</h2><p>${w[4]}</p>${open?`<p style="font-size:26px;font-weight:700;margin-top:16px">${w[1]}</p><p class="zh">${w[2]}</p><p>${w[5]}</p>`:''}<div class="row">${sayBtn(w[0]+'. '+w[4])}<button id="flip">${open?'Hide Chinese 隐藏中文':'Show Chinese 看中文'}</button></div>`};
+
+// games
+const chipBtn=(k,i,t='')=>`<button data-i="${i}" style="background:${k.x}" aria-label="Chip ${i+1}">${t}</button>`,intro=(a,b)=>`<p>${a}</p><p class="zh">${b}</p>`;
+// Hue order game. Level 1: six familiar colors, from Munsell 5R 5/16, 5YR 6/12, 5Y 8/10, 5G 6/8, 10B 5/8, 5P 4/12.
+// Level 2: all ten hue families. Change false to true to open it.
+const LEVEL2=false,SIX=[['#e62e43',5,'red 红'],['#db7b15',6,'orange 橙'],['#e6c735',8,'yellow 黄'],['#31a67a',6,'green 绿'],['#2381ad',5,'blue 蓝'],['#82469b',4,'purple 紫']].map(([x,v,n])=>({x,v,n}));
+const orderGame=(box,a,b,make)=>{let right,mix,at;const go=()=>{right=make();mix=shuf(right);at=0;
+box.innerHTML=intro(a,b)+`<div class="chips">${mix.map((k,i)=>chipBtn(k,i)).join('')}</div><p class="msg" aria-live="polite"></p><button class="main" data-new>New chips 换一组</button>`};
+box.onclick=e=>{if(e.target.closest('[data-new]'))return go();const b=e.target.closest('[data-i]');if(!b||b.disabled)return;const m=box.querySelector('.msg'),k=mix[b.dataset.i];
+if(k===right[at]){at++;b.disabled=true;b.textContent=at;b.style.color=(k.v||5)>6?'#111':'#fff';m.textContent=at===right.length?`All in order! 全部排对了！ ${right.map(r=>r.n).join(', ')}`:`Yes, ${k.n}. 对。`}else m.textContent='Not yet. Look again. 还不是，再看看。'};go()};
+const GAMES={
+match:['Match the color 配颜色',box=>{let goal,me={h:0,v:5,c:6};const now=()=>C(H[me.h],me.v,me.c);
+const paint=()=>{const k=now();$('me').style.background=k.x;$('me').style.color=k.v>5?'#111':'#fff';$('me').textContent=`Yours 你的 ${k.n}`;$('oh').textContent=H[me.h].slice(1);$('ov').textContent=k.v;$('oc').textContent=k.c};
+const go=()=>{const h=H[rnd(10)],v=4+rnd(4);goal=C(h,v,2+2*rnd(max(h,v)/2));$('goal').style.background=goal.x;$('goal').style.color=goal.v>5?'#111':'#fff';$('goal').textContent='Goal 目标';$('mm').textContent=''};
+box.innerHTML=intro('Move hue, value and chroma until your color matches the goal.','移动色相、明度和彩度，让你的颜色和目标一样。')+`<div class="swatches"><div id="goal"></div><div id="me"></div></div><div class="ctl"><label for="gh">Hue 色相<input type="range" id="gh" min="0" max="9" value="0"><span id="oh"></span></label><label for="gv">Value 明度<input type="range" id="gv" min="2" max="9" value="5"><span id="ov"></span></label><label for="gc">Chroma 彩度<input type="range" id="gc" min="2" max="20" step="2" value="6"><span id="oc"></span></label></div><p class="msg" id="mm" aria-live="polite"></p><div class="row"><button class="main" id="chk">Check 检查</button><button id="ng">New color 换颜色</button></div>`;
+[['gh','h'],['gv','v'],['gc','c']].forEach(([i,k])=>$(i).oninput=e=>{me[k]=+e.target.value;paint()});box.onclick=null;
+$('ng').onclick=go;$('chk').onclick=()=>{const k=now(),d=(H.indexOf(goal.h)-me.h+10)%10,m=[];if(d)m.push(`Hue 色相: ${Math.min(d,10-d)} step(s) away 差 ${Math.min(d,10-d)} 步`);if(k.v!==goal.v)m.push(k.v>goal.v?'Value: too light 太亮':'Value: too dark 太暗');if(k.c!==goal.c)m.push(k.c>goal.c?'Chroma: too strong 太鲜明':'Chroma: too gray 太灰');$('mm').textContent=m.length?m.join('. ')+'.':`A perfect match: ${goal.n}! 完全一样！`};go();paint()}],
+hues:['Put the hues in order 排列色相',box=>{let lv=1;const draw=()=>{box.innerHTML=`<div class="row" style="margin-bottom:14px"><button data-lv="1" aria-pressed="${lv===1}">Level 1: six colors 第 1 级：六种颜色</button><button data-lv="2" aria-pressed="${lv===2}" ${LEVEL2?'':'disabled style="opacity:.75;border-style:dashed;cursor:default"'}>Level 2: ten hues 第 2 级：十种色相${LEVEL2?'':' (coming later 以后开放)'}</button></div><div id="lvbox"></div>`;
+if(lv===1)orderGame($('lvbox'),'Start with red. Tap in rainbow order: red, orange, yellow, green, blue, purple.','从红开始，按彩虹的顺序点：红、橙、黄、绿、蓝、紫。',()=>SIX);
+else orderGame($('lvbox'),'Start with R, then go around the circle: R, YR, Y, GY, G, BG, B, PB, P, RP.','从 R 开始，绕圆环一圈：R、YR、Y、GY、G、BG、B、PB、P、RP。',()=>H.map(h=>C(h,6,6)));
+box.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{if(lv===+b.dataset.lv)return;lv=+b.dataset.lv;draw();box.querySelector(`[data-lv="${lv}"]`).focus()})};draw()}],
+chroma:['From quiet to strong 从安静到鲜明',box=>orderGame(box,'These chips have the same hue and value. Tap from the lowest chroma to the highest.','这些色块色相和明度相同。从彩度最低点到最高。',()=>{const h=['5R','5YR','5PB','5P','5RP'][rnd(5)];return[2,4,6,8,10].map(c=>C(h,5,c))})],
+value:['Find the matching gray 找相配的灰',box=>{let k,n=0,ok=0;const go=()=>{const v=3+rnd(6);k=C(H[rnd(10)],v,6);
+box.innerHTML=intro('Squint. Which gray is just as light or dark as this color?','眯起眼睛。哪个灰和这个颜色一样亮或暗？')+`<div class="swatches"><div style="background:${k.x}"></div><div id="gr" style="background:${CHIPS.N[5]}"></div></div><div class="chips">${[2,3,4,5,6,7,8,9].map(v=>`<button data-g="${v}" style="background:${CHIPS.N[v]}" aria-label="Gray ${v}"></button>`).join('')}</div><p class="msg" aria-live="polite">${n?`${ok} of ${n} right 答对 ${ok}/${n}`:''}</p><button class="main" data-new>Next color 下一个</button>`};
+let done=false;box.onclick=e=>{if(e.target.closest('[data-new]')){done=false;return go()}const b=e.target.closest('[data-g]');if(!b||done)return;done=true;const g=+b.dataset.g;$('gr').style.background=CHIPS.N[g];n++;if(g===k.v)ok++;
+box.querySelector('.msg').textContent=g===k.v?`Yes! ${k.n} and N${g} have the same value. 对！明度相同。`:`Close look: this is ${k.n}, so its gray is N${k.v}. You chose N${g}. 它的灰是 N${k.v}，你选了 N${g}。`};go()}],
+opposite:['Find the opposite 找对面的颜色',box=>{let h;const go=()=>{h=rnd(10);const k=vivid(H[h]);box.innerHTML=intro(`Which hue is across the circle from ${HN[H[h]][0].toLowerCase()}?`,`色相环上，${HN[H[h]][1]}的对面是什么？`)+`<div class="swatches"><div style="background:${k.x};color:${k.v>5?'#111':'#fff'}">${H[h]}</div><div id="op" style="background:${CHIPS.N[5]}"></div></div><div class="chips">${H.map((x,i)=>`<button data-i="${i}" style="background:${vivid(x).x};color:${vivid(x).v>6?'#111':'#fff'}" aria-label="${HN[x].join(' ')}">${x.slice(1)}</button>`).join('')}</div><p class="msg" aria-live="polite"></p><button class="main" data-new>Next hue 下一个</button>`};
+box.onclick=e=>{if(e.target.closest('[data-new]'))return go();const b=e.target.closest('[data-i]');if(!b)return;const i=+b.dataset.i,x=H[i],d=Math.min((i-h+10)%10,(h-i+10)%10);$('op').style.background=vivid(x).x;box.querySelector('.msg').textContent=d===5?`Yes! ${HN[H[h]][0]} and ${HN[x][0].toLowerCase()} are opposites. 对！${HN[H[h]][1]}和${HN[x][1]}在对面。`:`That is ${d} step(s) away. The opposite is 5 steps away. 差 ${d} 步，对面要走 5 步。`};go()}],
+mood:['Paint a feeling 画出感受',box=>{
+const F=[['calm','平静',6,8,2],['lively','有活力',1,7,10],['lonely','孤单',7,5,2],['mysterious','神秘',8,3,6],['warm','温暖',2,8,6]],lvl=(x,a)=>x<a[0]?0:x<a[1]?1:2,VW=[['low'],['middle'],['high']],VZ=['低','中','高'];
+let f=0,h=2,v=6,c=6;
+box.innerHTML=intro('Choose a feeling. Then change hue, value and chroma until the picture feels right to you. There is no wrong answer.','选一种感受，再调整色相、明度和彩度，直到你觉得这幅画对了。没有错误的答案。')+`<div class="row" id="mf" style="margin-bottom:14px">${F.map((x,i)=>`<button data-f="${i}">${x[0]} ${x[1]}</button>`).join('')}</div><svg id="ms" viewBox="0 0 400 210" style="width:100%;display:block;border-radius:16px" role="img" aria-label="A landscape in your colors"></svg><div class="ctl" style="margin-top:12px"><label for="mh">Hue 色相<input type="range" id="mh" min="0" max="9"><span id="mho"></span></label><label for="mv">Value 明度<input type="range" id="mv" min="3" max="8"><span id="mvo"></span></label><label for="mc">Chroma 彩度<input type="range" id="mc" min="2" max="12" step="2"><span id="mco"></span></label></div><p id="mt" style="font-weight:700;margin-top:14px" aria-live="polite"></p><p id="mz" class="zh"></p><div class="row"><button class="main" id="mi">Show one idea 看一个例子</button><span id="msay"></span></div>`;
+const draw=()=>{const a=H[h],o=H[(h+5)%10],cl=x=>Math.max(2,Math.min(9,x)),q=x=>Math.max(2,x-x%2),sky=C(a,v,c),far=C(a,cl(v-2),q(c/2|0)),wat=C(a,cl(v+1),2),gr=C(H[(h+1)%10],cl(v-1),q(c)),hill=C(a,cl(v-3),2),tr=C(o,cl(v>6?5:v+1),Math.min(14,c+4)),tk=C(o,2,2);
+$('ms').innerHTML=`<rect width="400" height="210" fill="${sky.x}"/><path d="M0 52Q90 34 180 48T400 40V62Q300 52 200 64T0 66Z" fill="${wat.x}" opacity=".55"/><path d="M90 118Q200 112 270 88T400 74V128H90Z" fill="${hill.x}"/><path d="M0 122H400V182H0Z" fill="${wat.x}"/><path d="M150 140H330M60 156H210M240 166H380" stroke="${far.x}" stroke-width="3" stroke-linecap="round"/><path d="M0 178Q100 164 200 178T400 172V210H0Z" fill="${gr.x}"/><path d="M82 178Q86 120 80 60" stroke="${tk.x}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M82 124L56 92M82 108L106 78" stroke="${tk.x}" stroke-width="4" stroke-linecap="round"/>${[[80,34,20],[56,56,20],[104,54,20],[42,84,17],[118,82,17],[78,72,22],[62,108,14],[100,106,14]].map(p=>`<ellipse cx="${p[0]}" cy="${p[1]}" rx="${p[2]}" ry="${p[2]*.82}" fill="${tr.x}"/>`).join('')}`;
+$('mh').value=h;$('mv').value=v;$('mc').value=c;$('mho').textContent=a.slice(1);$('mvo').textContent=v;$('mco').textContent=c;
+$('mf').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===f));
+const V=lvl(v,[5,7]),K=lvl(c,[4,8]),en=`My picture feels ${F[f][0]}. The sky is ${HN[a][0].toLowerCase()}, with ${VW[V][0]} value and ${VW[K][0]} chroma.`;
+$('mt').textContent=en;$('mz').textContent=`我的画让人觉得${F[f][1]}。天空是${HN[a][1]}色相，明度${VZ[V]}，彩度${VZ[K]}。`;$('msay').innerHTML=sayBtn(en)};
+$('mf').onclick=e=>{const b=e.target.closest('[data-f]');if(b){f=+b.dataset.f;draw()}};$('mh').oninput=e=>{h=+e.target.value;draw()};$('mv').oninput=e=>{v=+e.target.value;draw()};$('mc').oninput=e=>{c=+e.target.value;draw()};
+$('mi').onclick=()=>{[,,h,v,c]=F[f];draw()};draw()}],
+plan:['Make a color plan 做色彩计划',box=>{let h=7,p=2;const plans=['One hue 一个色相','Neighbors 相邻色','Opposites 对面色'];
+const draw=()=>{const a=H[h],l=p===1?H[(h+9)%10]:a,r=p===1?H[(h+1)%10]:a,o=p===2?H[(h+5)%10]:p===1?r:a,k=[C(l,8,2),C(a,6,4),C(r,4,4),C(a,2,2),vivid(o)];
+box.innerHTML=`<div class="two"><div><h3>The gray trick 灰色的把戏</h3><svg viewBox="0 0 400 150" style="width:100%;display:block" role="img" aria-label="The same gray square on black and on white"><rect width="200" height="150" fill="#1c1c1c"/><rect x="200" width="200" height="150" fill="#f4f4f4"/><rect x="125" y="50" width="150" height="50" fill="${CHIPS.N[6]}" ${box.dataset.bar?'':'visibility="hidden"'}/><rect x="75" y="50" width="50" height="50" fill="${CHIPS.N[6]}"/><rect x="275" y="50" width="50" height="50" fill="${CHIPS.N[6]}"/></svg><p style="margin-top:10px">Which gray square is lighter? 哪个灰更亮？</p><button data-bar>${box.dataset.bar?'Hide 隐藏':'Show the answer 看答案'}</button>${box.dataset.bar?'<p style="margin-top:10px">They are the same gray, N6. 它们是同一种灰。</p>':''}</div>
+<div><h3>Your plan 你的计划</h3><div class="row">${plans.map((x,i)=>`<button data-p="${i}" aria-pressed="${i===p}">${x}</button>`).join('')}</div><div class="chips">${H.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===h}" aria-label="${HN[x].join(' ')}" style="width:44px;height:44px;background:${vivid(x).x};color:${vivid(x).v>6?'#111':'#fff'};${i===h?'box-shadow:0 0 0 3px var(--ink)':''}">${x.slice(1)}</button>`).join('')}</div></div></div>
+<svg viewBox="0 0 800 340" style="width:100%;display:block;margin-top:24px" role="img" aria-label="A landscape painted with your plan"><rect width="800" height="340" fill="${k[0].x}"/><path d="M0 190Q130 70 260 160T520 130T800 170V340H0Z" fill="${k[1].x}"/><path d="M0 250Q200 170 420 235T800 215V340H0Z" fill="${k[2].x}"/><path d="M0 305Q260 255 520 300T800 285V340H0Z" fill="${k[3].x}"/><path d="M545 240V196L585 164L625 196V240Z" fill="${k[4].x}"/><path d="M585 164L625 196V240H598V196Z" fill="${k[3].x}" opacity=".35"/><rect x="562" y="208" width="15" height="32" fill="${k[3].x}"/></svg>
+<p style="margin-top:12px">Quiet colors: ${k.slice(0,4).map(x=>x.n).join(', ')}. One strong color: ${k[4].n}.</p><p class="zh">四个安静的颜色，加一个鲜明的颜色。</p>`};
+box.onclick=e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset;let s='[data-bar]';if('bar'in q)box.dataset.bar=box.dataset.bar?'':'1';else if(q.p){p=+q.p;s=`[data-p="${p}"]`}else if(q.i){h=+q.i;s=`[data-i="${h}"]`}draw();box.querySelector(s).focus()};draw()}]};
+
+// lesson
+const showLesson=n=>{const l=LESSONS[n-1],hz=(a,b)=>`${a}<span>${b}</span>`;
+$('lnum').textContent=`Lesson ${n} of ${LESSONS.length} 第 ${n} 课`;$('len').textContent=l.en;$('lzh').textContent=l.zh;
+$('lpic').innerHTML=COVERS[n-1]();$('lpic').style.height=n===7?'auto':'';$('lcap').textContent=n===7?'Autumn 《秋》, acrylic, 13 × 7 cm, by 晨霞子':'';$('lesson').style.setProperty('--ac',AC[n-1][0]);$('lesson').style.setProperty('--tint',AC[n-1][1]);$('lheart').innerHTML=heart('l-'+n,l.en);
+$('s-read').append($('art'));$('text').innerHTML=l.t.map(s=>{const en=s[0].split(' ').map(x=>x.split('=')[0].replace(/_/g,' ')).join(' ');return`<div class="sent"><p class="en" lang="en">${en} ${sayBtn(en)}</p><p class="zh" lang="zh">${s[1]}</p></div>`}).join('');
+$('art').innerHTML=(l.art||[]).map(a=>`<figure><img src="${a[0]}" alt="${a[1]}, painting by Claude Monet"><figcaption><b>${a[5]} <span class="z">${a[6]}</span></b><br><i>${a[1]}</i>, ${a[3]}<br><span class="z">${a[2]}，${a[4]}</span></figcaption></figure>`).join('')+(l.art?'<p class="cap" style="margin:0">Claude Monet 克劳德·莫奈. Courtesy National Gallery of Art, Washington. 图片由华盛顿国家美术馆提供。</p>':'');if(l.art)$('text').children[1].after($('art'));
+$('lwords').innerHTML=l.words.map(wordHTML).join('');
+mount('lgame',n);
+$('ptitle').textContent=`${l.paint.en} ${l.paint.zh}`;$('pneed').innerHTML=`You need: ${l.paint.need}.<br><span class="zh">需要：${l.paint.needZh}。</span>`;$('psteps').innerHTML=l.paint.steps.map(s=>`<li>${hz(...s)}</li>`).join('');$('look').textContent=l.look[0];$('lookzh').textContent=l.look[1];
+$('next').innerHTML=(n>1?`<a class="btn" href="#lesson-${n-1}">Back 上一课</a>`:'<a class="btn" href="#home">All lessons 全部</a>')+(n<LESSONS.length?`<a class="btn main" href="#lesson-${n+1}">Next lesson 下一课</a>`:'<a class="btn main" href="#words">Review words 复习</a>')};
+const AC=[['#d63c31','#fbd3c8'],['#c25a08','#cdeaf5'],['#8f6a00','#fbe59a'],['#16834f','#cfe3d8'],['#2a6cc4','#cfe2f8'],['#7d4fb5','#e0d0f2'],['#b03a72','#f7d6e4']];const TABS=[['Parts','三部分'],['Hue','色相'],['Value','明度'],['Chroma','彩度'],['Mixing','调色'],['Plan','配色'],['Feeling','感受']];$('tabs').firstElementChild.innerHTML=TABS.map((t,i)=>`<a href="#lesson-${i+1}"><b style="background:${AC[i][0]}">${i+1}</b>${t[0]}<br>${t[1]}</a>`).join('');
+const SEC=['s-read','s-words','s-play','s-paint'],spy=()=>{if($('lesson').hidden)return;let c=SEC[0];SEC.forEach(i=>{if($(i).getBoundingClientRect().top<innerHeight*.4)c=i});document.querySelectorAll('#bar button').forEach(b=>b.dataset.j===c?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))};
+addEventListener('scroll',spy,{passive:true});$('bar').onclick=e=>{const b=e.target.closest('button');if(b)$(b.dataset.j).scrollIntoView()};
+$('gloss').onclick=()=>{const on=$('text').classList.toggle('nogloss');$('art').classList.toggle('nogloss',on);$('gloss').setAttribute('aria-pressed',!on)};
+$('cover').onclick=()=>{const on=$('book').classList.toggle('hidezh');$('cover').setAttribute('aria-pressed',on)};
+$('pickl').onclick=e=>{const b=e.target.closest('[data-l]');if(b){const x=$('pickl').scrollLeft;ls=+b.dataset.l;wi=0;open=false;drawDeck();$('pickl').scrollLeft=x;$('pickl').querySelector('[aria-pressed=true]').focus()}};
+$('deck').onclick=e=>{if(e.target.closest('#flip')){open=!open;drawDeck();$('flip').focus()}};$('prev').onclick=()=>{wi--;open=false;drawDeck()};$('nextw').onclick=()=>{wi++;open=false;drawDeck()};
+let seen=false,wantN=0;const drawCode=n=>{wantN=n;const o=!locked();$('cpic').innerHTML=COVERS[(n||4)-1]();$('cform').hidden=o;$('ctitle').textContent=o?'All lessons are open 全部课程已打开':n?`Lesson ${n} needs a code 第 ${n} 课需要兑换码`:'Enter your code 输入兑换码';$('ctext').textContent=o?'Enjoy lessons 1 to 7 on this device. 这台设备可以学习第 1–7 课。':'Lessons 1 to 3 are free. One code opens lessons 4 to 7. 第 1–3 课免费，一个兑换码打开第 4–7 课。';$('cmsg').textContent=''};
+$('cform').onsubmit=async e=>{e.preventDefault();const t=$('cin').value,m=$('cmsg');if(!clean(t)){m.textContent='Please type your code. 请输入兑换码。';return $('cin').focus()}$('cgo').disabled=true;m.textContent='Checking… 正在检查…';let ok=false,err=false;try{ok=await tryCode(t)}catch(x){err=true}$('cgo').disabled=false;
+if(ok){$('cin').value='';lessonGame.l=0;if(wantN)route();else location.hash='lesson-4'}else m.textContent=err?'This browser cannot open the code. Try Safari or Chrome. 这个浏览器打不开，请换 Safari 或 Chrome。':'That code did not work. Please check each letter. 兑换码不对，请逐个检查。'};
+const route=()=>{const h=location.hash.slice(1),m=/^lesson-([1-7])(?:-([1-7]))?$/.exec(h),g=/^game-([1-7])$/.exec(h),want=m||g,shut=want&&LESSONS[want[1]-1].locked,v=shut?'code':m?'lesson':g?'play':['words','games','saved','code'].includes(h)?h:'home';['code','home','lesson','words','games','play','saved'].forEach(i=>$(i).hidden=i!==v);
+$('bar').hidden=!m||shut;$('hcode').hidden=!locked();if(v==='code')drawCode(shut?+want[1]:0);if(v==='games')drawGames();document.querySelectorAll('#tabs a').forEach((a,i)=>m&&+m[1]===i+1?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(m&&!shut){if(lessonGame.l!==m[1]){showLesson(+m[1]);lessonGame.l=m[1]}}if(g&&!shut){lessonGame.l=0;mount('pgame',+g[1])}if(v==='home')drawList();if(v==='words'){drawDeck();drawBook()}if(v==='saved')drawSaved();
+if(seen){scrollTo(0,0);if(v==='code')$('ctitle').focus({preventScroll:true});else if(m)$('len').focus({preventScroll:true});if(g&&!shut)$('pgtitle').focus({preventScroll:true})}seen=true;spy()};
+$('wheel').innerHTML='<circle r="58" fill="#fff"/>'+H.map((h,i)=>{const p=(a,q)=>`${(q*Math.sin(a)).toFixed(1)} ${(-q*Math.cos(a)).toFixed(1)}`,a=(i-.44)*Math.PI/5,b=(i+.44)*Math.PI/5;return`<path d="M${p(a,52)}A52 52 0 0 1 ${p(b,52)}L${p(b,24)}A24 24 0 0 0 ${p(a,24)}Z" fill="${vivid(h).x}"/>`}).join('')+`<circle r="18" fill="${CHIPS.N[5]}"/>`;
+addEventListener('hashchange',route);drawPage();
+(async()=>{const k=store.get('key');if(k)try{await openWith(b64(k))}catch(e){}route()})();
+}</script>
+
+<style>
+#tabs,.top,body.first #bar,body.first footer,body.first #lhead,body.first #s-read,body.first #next,body.first #lesson .card:not(.shown){display:none!important}
+body.first #lesson>.band{padding:0 5vw}
+#orchard{max-width:850px;margin:auto;padding:16px 14px 0;text-align:center;color:#253c36}
+#orchard h1{font:600 clamp(24px,4vw,38px)/1.2 Georgia,serif;margin:8px 0 16px}
+#orchard small{font:bold 13px system-ui;letter-spacing:2px;color:#963d35}
+#orchard svg{display:block;width:100%;max-height:54vh;margin:auto}
+#orchard button{font:600 15px system-ui;border:1px solid #d7dbd2;background:white;color:#264338;border-radius:24px;min-height:44px;padding:8px 14px;margin:3px}
+#orchard button[aria-pressed=true]{background:#25493d;color:white}
+#actions{margin:14px auto}
+#answers{text-align:left;line-height:1.6}
+#answers p{margin:8px 0}
+#answers .chart{margin-top:18px}
+#orchard .line{display:flex;justify-content:space-between;align-items:center}
+#orchard a{color:inherit;font-size:15px}
+@media(max-width:600px){#actions{display:grid;grid-template-columns:repeat(3,1fr)}#actions button{justify-content:center}#orchard button{font-size:14px;padding:7px 10px;margin:2px}}
+</style>
+<script>
+(()=>{
+const el=id=>document.getElementById(id), chart=document.querySelector('.chart')
+chart.remove();el('list').after(el('hcode'))
+const rows=[['5R','5Y','5G','5B','5P'].map(h=>[h,5,6]),[3,4,5,6,7].map(v=>['5R',v,6]),[2,4,8,10,14].map(c=>['5R',4,c])]
+function orchard(){
+return '<svg viewBox="0 0 600 372" role="img" aria-label="Apples varying by hue, lightness and colour strength. 苹果的色相、明度和彩度逐行变化。"><rect width="600" height="372" rx="28" fill="#f3f1ea"/><path d="M24 124H576M24 248H576" stroke="#dedcd4"/>'+rows.map((row,r)=>row.map(([h,v,c],i)=>`<g transform="translate(${68+i*116} ${68+r*124})"><ellipse cy="41" rx="34" ry="4" fill="#443828" opacity=".11"/><path d="M0 -23C-56 -50 -51 23 -24 38Q-15 43 0 39Q16 43 24 38C51 23 56 -50 0 -23" fill="${CHIPS[h][v][c]}"/><path d="M0 -21Q-1 -36 6 -46" fill="none" stroke="#574234" stroke-width="5" stroke-linecap="round"/><path d="M3 -34Q13 -53 32 -45Q20 -29 3 -34" fill="#57704a"/><path d="M-30 1Q-30 -15 -19 -17" stroke="white" opacity=".46" fill="none" stroke-width="6" stroke-linecap="round"/></g>`).join('')).join('')+'</svg>'}
+COVERS[0]=orchard
+const box=document.createElement('div');box.id='orchard';el('lesson').prepend(box)
+let zh=false,mode='',voice
+const tr=(a,b)=>zh?b:a
+const lines=()=>[tr('Read, experiment with Munsell colours, then try painting.','读一读，试试孟塞尔颜色，再动手画一画。'),tr('Look across each row of apples. What changes?','横着看每一排苹果，什么发生了变化？'),...LESSONS[0].t.slice(2).map(t=>t[+zh])]
+function stop(){if(voice){voice=null;speechSynthesis.cancel()}}
+function render(){
+box.innerHTML=`<div class="line"><a href="#home">${tr('← Lessons','← 全部课程')}</a><small>${tr('LESSON 01','第 1 课')}</small><button id="switchLang">${tr('中文','English')}</button></div><h1>${tr('Three parts of a colour','颜色的三个部分')}</h1>${orchard()}<div id="actions">${['Listen','Read','Explore','Try it','Words','Paint'].map((k,i)=>`<button aria-pressed="${i===0?!!voice:mode===k}">${i===0&&voice?tr('Stop','停止'):tr(k,['听一听','阅读','探索','试一试','生词','绘画'][i])}</button>`).join('')}</div><div id="answers" aria-live="polite"></div>`
+el('switchLang').onclick=()=>{stop();zh=!zh;render()}
+const out=el('answers')
+if(mode==='Read')out.innerHTML=lines().map(t=>'<p>'+t+'</p>').join('')
+if(mode==='Explore'){
+out.innerHTML=[tr('Hue · The colour family changes.','色相 · 颜色的种类改变。'),tr('Value · Dark red becomes lighter.','明度 · 红色从暗变亮。'),tr('Chroma · Muted red becomes vivid.','彩度 · 红色从灰变鲜艳。')].map((t,i)=>'<p><b>'+(i+1)+' · '+t+'</b><br>'+rows[i].map(([h,v,c])=>h+' '+v+'/'+c).join('　')+'</p>').join('')
+out.append(chart)}
+for(const [key,id] of Object.entries({'Try it':'play',Words:'words',Paint:'paint'}))el('s-'+id).classList.toggle('shown',mode===key)
+el('actions').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{
+if(!i){
+if(voice){stop();render();return}
+if(!window.speechSynthesis){mode='Read';render();return}
+const u=voice=new SpeechSynthesisUtterance(lines().join(' '));u.lang=zh?'zh-CN':'en-CA';u.rate=.9
+u.onend=u.onerror=e=>{if(voice===u){voice=null;if(e.type==='error')mode='Read';render()}}
+speechSynthesis.speak(u)
+}else{const key=['','Read','Explore','Try it','Words','Paint'][i];mode=mode===key?'':key}
+render();el('actions').children[i].focus({preventScroll:true})
+if(i&&mode)el('actions').scrollIntoView({block:'start'})
+})
+}
+function update(){stop();mode='';const active=/^#lesson-1(?:-|$)/.test(location.hash);document.body.classList.toggle('first',active);box.hidden=!active;if(active)render()}
+addEventListener('hashchange',update);update()
+})()
+</script>
