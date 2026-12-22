@@ -15,6 +15,7 @@ Lessons 1 to 3 are free. Lessons 4 to 7 open with a code.
 - `locked.js`: lessons 4 to 7, encrypted (made by a private build tool, do not edit)
 - `chips.js`: Munsell chips as sRGB colors
 - `covers.js`: lesson pictures
+- `figs.js`: teaching pictures for the reading part
 - `autumn.jpg`: 《秋》, a painting by 晨霞子 (all rights reserved)
 - `monet-*.jpg`: Claude Monet, *Argenteuil* (1970.17.42), *The Artist's Garden at Vétheuil* (1970.17.45), *The Houses of Parliament, Sunset* (1963.10.48). Courtesy National Gallery of Art, Washington, open access (CC0).
 
