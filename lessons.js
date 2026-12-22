@@ -223,8 +223,8 @@ var LESSONS=[
     "颜色那么多，怎样给它们排队呢？"
    ],
    [
-    "In this lesson, you will bend the rainbow into a circle and meet ten hue families.",
-    "这一课，你会把彩虹弯成圆环，认识十个色相家族。"
+    "In this lesson, you will bend the rainbow into a circle and meet ten hue families and 40 hues.",
+    "这一课，你会把彩虹弯成圆环，认识十个色相家族和 40 个色相。"
    ]
   ],
   "say": {
@@ -296,6 +296,65 @@ var LESSONS=[
      "灰色的空位在等另外五个色相。",
      0
     ]
+   ],
+   "7": [
+    [
+     "Here is the red family.",
+     "这是红色家族。",
+     [
+      14,
+      6,
+      312,
+      78
+     ]
+    ],
+    [
+     "2.5R is a little closer to purple.",
+     "2.5R 稍微靠近紫色。",
+     [
+      16,
+      8,
+      80,
+      80
+     ]
+    ],
+    [
+     "10R is a little closer to orange.",
+     "10R 稍微靠近橙色。",
+     [
+      244,
+      8,
+      80,
+      80
+     ]
+    ]
+   ],
+   "8": [
+    [
+     "At the top is the red family, with four hues.",
+     "最上面是红色家族，有四个色相。",
+     [
+      140,
+      4,
+      76,
+      56
+     ]
+    ],
+    [
+     "Next comes the yellow-red family, with four more.",
+     "接着是黄红家族，又有四个。",
+     [
+      198,
+      12,
+      60,
+      62
+     ]
+    ],
+    [
+     "Go all the way around, and you have 40.",
+     "绕一整圈，就是 40 个。",
+     0
+    ]
    ]
   },
   "zh": "色相环",
@@ -328,8 +387,16 @@ var LESSONS=[
     "每个色相都有短名称，比如 R、YR 或 Y。"
    ],
    [
+    "Each family has four steps: 2.5, 5, 7.5, and 10.",
+    "每个家族有四级：2.5、5、7.5 和 10。"
+   ],
+   [
     "The number 5 means the middle of that family.",
     "数字 5 表示那个家族的正中间。"
+   ],
+   [
+    "Ten families with four steps make 40 hues.",
+    "十个家族，每个四级，一共 40 个色相。"
    ],
    [
     "Neighbors on the circle look alike.",
@@ -392,6 +459,14 @@ var LESSONS=[
     "adjective",
     "These two greens look alike.",
     "这两种绿看起来相似。"
+   ],
+   [
+    "step",
+    "级；一步",
+    "jí; yí bù",
+    "noun",
+    "Each hue family has four steps.",
+    "每个色相家族有四级。"
    ],
    [
     "middle",
