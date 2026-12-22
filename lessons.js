@@ -4,12 +4,63 @@ var LESSONS=[
   "en": "Three parts of a color",
   "say": {
    "0": [
-    "Look at the two apples. Both are red. The left apple is lighter, and the right apple is darker. One word, red, is not enough to describe them.",
-    "看这两个苹果，它们都是红的。左边的较亮，右边的较暗。只用一个“红”字，还不能把它们说清楚。"
+    [
+     "The left apple is lighter.",
+     "左边的苹果较亮。",
+     [
+      56,
+      12,
+      98,
+      108
+     ]
+    ],
+    [
+     "The right apple is darker.",
+     "右边的苹果较暗。",
+     [
+      186,
+      12,
+      98,
+      108
+     ]
+    ],
+    [
+     "One word, red, is not enough to describe them.",
+     "只用一个“红”字，还不能把它们说清楚。",
+     0
+    ]
    ],
    "3": [
-    "Here are the three parts of a color. The circle shows hue, the color families. The gray steps show value, from light to dark. The red steps show chroma, from gray to strong.",
-    "这是颜色的三个部分。圆环表示色相，也就是颜色的家族。灰色的台阶表示明度，从亮到暗。红色的台阶表示彩度，从灰到鲜明。"
+    [
+     "The circle shows hue, the color families.",
+     "圆环表示色相，也就是颜色的家族。",
+     [
+      12,
+      8,
+      96,
+      122
+     ]
+    ],
+    [
+     "The gray steps show value, from light to dark.",
+     "灰色的台阶表示明度，从亮到暗。",
+     [
+      122,
+      8,
+      96,
+      122
+     ]
+    ],
+    [
+     "The red steps show chroma, from gray to strong.",
+     "红色的台阶表示彩度，从灰到鲜明。",
+     [
+      230,
+      8,
+      106,
+      122
+     ]
+    ]
    ]
   },
   "zh": "颜色的三个部分",
@@ -158,12 +209,63 @@ var LESSONS=[
   "en": "The hue circle",
   "say": {
    "0": [
-    "Follow the rainbow from the outside to the inside: red, orange, yellow, green, blue, purple. Each color slowly becomes the next one.",
-    "从外向里看彩虹：红、橙、黄、绿、蓝、紫。每一种颜色慢慢变成下一种颜色。"
+    [
+     "Follow the rainbow from the outside to the inside.",
+     "从外向里看彩虹。",
+     0
+    ],
+    [
+     "Red, orange, yellow, green, blue, purple.",
+     "红、橙、黄、绿、蓝、紫。",
+     0
+    ],
+    [
+     "Each color slowly becomes the next one.",
+     "每一种颜色慢慢变成下一种颜色。",
+     0
+    ]
    ],
    "2": [
-    "Imagine we bend the rainbow into a circle. Start at the top with red. Move to the right: yellow, green, blue, purple. Then you come back to red. The gray spaces are waiting for five more hues.",
-    "想象把彩虹弯成一个圆环。从最上面的红开始，向右走：黄、绿、蓝、紫，然后又回到红。灰色的空位在等另外五个色相。"
+    [
+     "Imagine we bend the rainbow into a circle.",
+     "想象把彩虹弯成一个圆环。",
+     0
+    ],
+    [
+     "Start at the top with red.",
+     "从最上面的红开始。",
+     [
+      142,
+      4,
+      56,
+      50
+     ]
+    ],
+    [
+     "Move to the right: yellow, then green.",
+     "向右走：黄，然后是绿。",
+     [
+      182,
+      38,
+      76,
+      126
+     ]
+    ],
+    [
+     "Then blue and purple, and back to red.",
+     "再到蓝和紫，然后又回到红。",
+     [
+      82,
+      38,
+      76,
+      126
+     ]
+    ],
+    [
+     "The gray spaces are waiting for five more hues.",
+     "灰色的空位在等另外五个色相。",
+     0
+    ]
    ]
   },
   "zh": "色相环",
@@ -304,12 +406,78 @@ var LESSONS=[
   "en": "Value: light and dark",
   "say": {
    "0": [
-    "The left flower has yellow and orange petals. On the right, the hues are gone, but you can still see every petal. Light and dark show you the shape.",
-    "左边的花有黄色和橙色的花瓣。右边的色相不见了，但每一片花瓣还看得清楚。是亮和暗让你看见形状。"
+    [
+     "The left flower has yellow and orange petals.",
+     "左边的花有黄色和橙色的花瓣。",
+     [
+      36,
+      6,
+      108,
+      122
+     ]
+    ],
+    [
+     "On the right, the hues are gone, but you can still see every petal.",
+     "右边的色相不见了，但每一片花瓣还看得清楚。",
+     [
+      196,
+      6,
+      108,
+      122
+     ]
+    ],
+    [
+     "Light and dark show you the shape.",
+     "是亮和暗让你看见形状。",
+     0
+    ]
    ],
    "6": [
-    "Look at the yellow, then the gray under it. The gray is light, value 8. Now look at the purple-blue. Its gray is dark, value 4. Two strong colors can have very different values.",
-    "先看黄色，再看它下面的灰。这个灰很亮，明度是 8。再看紫蓝，它的灰很暗，明度是 4。两种鲜明的颜色，明度可以差很多。"
+    [
+     "Look at the yellow, then the gray under it.",
+     "先看黄色，再看它下面的灰。",
+     [
+      34,
+      8,
+      112,
+      100
+     ]
+    ],
+    [
+     "This gray is light, value 8.",
+     "这个灰很亮，明度是 8。",
+     [
+      34,
+      55,
+      112,
+      52
+     ]
+    ],
+    [
+     "Now look at the purple-blue.",
+     "再看紫蓝。",
+     [
+      194,
+      8,
+      112,
+      52
+     ]
+    ],
+    [
+     "Its gray is dark, value 4.",
+     "它的灰很暗，明度是 4。",
+     [
+      194,
+      55,
+      112,
+      52
+     ]
+    ],
+    [
+     "Two strong colors can have very different values.",
+     "两种鲜明的颜色，明度可以差很多。",
+     0
+    ]
    ]
   },
   "zh": "明度：亮与暗",

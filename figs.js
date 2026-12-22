@@ -41,7 +41,7 @@ return {
 4:function(){return svg(104,row([N[5]].concat([2,4,6,8,10,12].map(function(c){return X('5PB',5,c)})),20,14,38,44,5)+[0,2,4,6,8,10,12].map(function(n,i){return T(39+i*43,78,n)}).join('')+T(170,98,'chroma 彩度',{s:13}),'From gray, chroma 0, to strong purple-blue')},
 5:function(){var a=[['5R',20],['5Y',12],['5G',28],['5B',16],['5P',28]];return svg(162,a.map(function(k,i){return R(44,12+i*24,k[1]*8.5,18,vivid(k[0]).x,5)+T(26,27+i*24,k[0].slice(1))+T(54+k[1]*8.500,27+i*24,k[1],{a:'start'})}).join('')+T(170,149,'chroma limit at value 5 明度 5 的彩度极限',{s:13}),'Different hues reach different chroma limits at value 5')},
 6:function(){var y=[2,4,6,8,12,14,16,18,20],p=[10,14,18,20,18,14,10,6,2],s='';for(var v=1;v<10;v++){var t=12+(9-v)*17;s+=R(170-8-p[v-1]*6.5,t,p[v-1]*6.5,14,v>1?X('5PB',v,20):'#1d1440',4)+R(178,t,y[v-1]*6.5,14,v>1?X('5Y',v,20):'#241f0c',4)}
-return svg(190,s+R(164,12,12,150,N[5],3)+T(70,184,'purple-blue 紫蓝',{s:13})+T(262,184,'yellow 黄',{s:13}),'The Munsell shape has uneven sides: purple-blue is widest when dark, yellow when light')},
+return svg(190,s+R(164,12,12,150,N[5],3)+T(70,184,'purple-blue 紫蓝',{s:13})+T(215,184,'yellow 黄',{s:13}),'The Munsell shape has uneven sides: purple-blue is widest when dark, yellow when light')},
 7:function(){return svg(112,R(24,14,140,84,X('5R',5,12),10)+R(74,38,40,36,X('5R',5,18),6)+R(176,14,140,84,X('5B',5,2),10)+R(226,38,40,36,X('5R',5,18),6),'The same red looks stronger among quiet colors')}},
 5:{
 2:function(){return svg(190,wheel(170,95,84,[0,5],1,0),'A line from red across the circle to blue-green')},
