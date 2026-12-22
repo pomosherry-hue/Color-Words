@@ -15,23 +15,23 @@ var LESSONS=[
   "say": {
    "0": [
     [
-     "The left apple is lighter.",
-     "左边的苹果较亮。",
+     "The left apple is lighter and stronger.",
+     "左边的苹果较亮，也更鲜明。",
      [
-      56,
-      12,
-      98,
-      108
+      122,
+      142,
+      448,
+      484
      ]
     ],
     [
-     "The right apple is darker.",
-     "右边的苹果较暗。",
+     "The right apple is darker and more gray.",
+     "右边的苹果较暗，也更灰。",
      [
-      186,
-      12,
-      98,
-      108
+      616,
+      142,
+      444,
+      484
      ]
     ],
     [
@@ -237,12 +237,22 @@ var LESSONS=[
     [
      "Red, orange, yellow, green, blue, purple.",
      "红、橙、黄、绿、蓝、紫。",
-     0
+     [
+      430,
+      36,
+      360,
+      110
+     ]
     ],
     [
      "Each color slowly becomes the next one.",
      "每一种颜色慢慢变成下一种颜色。",
-     0
+     [
+      430,
+      36,
+      360,
+      110
+     ]
     ]
    ],
    "2": [
@@ -437,23 +447,23 @@ var LESSONS=[
   "say": {
    "0": [
     [
-     "The left flower has yellow and orange petals.",
-     "左边的花有黄色和橙色的花瓣。",
+     "The left half has yellow and orange petals.",
+     "左半边有黄色和橙色的花瓣。",
      [
-      36,
-      6,
-      108,
-      122
+      246,
+      10,
+      352,
+      630
      ]
     ],
     [
-     "On the right, the hues are gone, but you can still see every petal.",
-     "右边的色相不见了，但每一片花瓣还看得清楚。",
+     "On the right half, the hues are gone, but you can still see every petal.",
+     "右半边的色相不见了，但每一片花瓣还看得清楚。",
      [
-      196,
-      6,
-      108,
-      122
+      598,
+      10,
+      342,
+      630
      ]
     ],
     [

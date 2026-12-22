@@ -181,10 +181,11 @@ box.onclick=e=>{const b=e.target.closest('button');if(!b)return;const q=b.datase
 
 // picture book: one picture at a time; the voice reads line by line and the picture lights up the part being described
 const book={p:[],i:0,k:-1,run:0,zh:false,n:0};
-const IMG={'autumn.jpg':[1400,733],'monet-argenteuil.jpg':[1200,917],'monet-garden.jpg':[958,1200],'monet-sunset.jpg':[1200,1059],'raincoat.jpg':[1200,800]};
+const IMG={'autumn.jpg':[1400,733],'monet-argenteuil.jpg':[1200,917],'monet-garden.jpg':[958,1200],'monet-sunset.jpg':[1200,1059],...Object.fromEntries(['raincoat','apples','rainbow','sunflower','canoe','house'].map(f=>[f+'.jpg',[1200,800]]))};
 const imgSvg=(f,a)=>`<svg class="fig" viewBox="0 0 ${IMG[f].join(' ')}" role="img" aria-label="${a}"><image href="${f}" width="${IMG[f][0]}" height="${IMG[f][1]}"/></svg>`;
 // painted scenes take the place of the simple drawings
-delete PICS[4][0];PICS[4][1]=()=>imgSvg('raincoat.jpg','A girl in a yellow raincoat walks on a wet gray street');
+delete PICS[4][0];
+[[1,0,'apples','Two red apples on a table, one bright and one dull'],[2,0,'rainbow','Two students look at a rainbow over a bay'],[3,0,'sunflower','A sunflower, half in color and half in gray'],[4,1,'raincoat','A girl in a yellow raincoat walks on a wet gray street'],[5,3,'canoe','A red canoe on a blue-green lake'],[6,6,'house','A small orange house among quiet gray hills']].forEach(p=>PICS[p[0]][p[1]]=()=>imgSvg(p[2]+'.jpg',p[3]));
 const plain=t=>t.split(' ').map(x=>x.split('=')[0].replace(/_/g,' ')).join(' ');
 const buildBook=(l,n)=>{stopBook();const L=s=>[plain(s[0]),s[1],s[2]||0],P=[{l:l.intro.map(L)}];
 if(l.art){const cr='<br>Courtesy National Gallery of Art, Washington';[[0,2],[2,4],[4,5],[5,6]].forEach((c,k)=>{const a=l.art[k-1];P.push({s:a?imgSvg(a[0],a[1]+', painting by Claude Monet'):imgSvg('autumn.jpg','Autumn, painting by 晨霞子'),c:a?`<b style="color:var(--ink);font-size:15px">${a[5]} <span class="z">${a[6]}</span></b><br>Claude Monet 莫奈, <i>${a[1]}</i>, ${a[3]} <span class="z">${a[2]}</span>${cr}`:'Autumn 《秋》, acrylic, by 晨霞子',l:[...l.t.slice(...c).map(L),...(a?a[7]:l.say[1])]})});
