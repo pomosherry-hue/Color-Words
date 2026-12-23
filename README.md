@@ -5,8 +5,8 @@ Bilingual color lessons for middle school students, built on the Munsell color s
 
 **Website 网址:** https://pomosherry-hue.github.io/Color-Words/
 
-Two series: Color Words 颜色的语言 and Color Feelings 颜色的心情. The first three lessons of each are free. One code opens the rest of both.
-两个系列，前三课都免费，一个兑换码打开其余全部课程。
+Three series: Color Words 颜色的语言, Color Feelings 颜色的心情 and Color Harmony 颜色的和谐. The first three lessons of each are free. One code opens the rest of all three.
+三个系列，前三课都免费，一个兑换码打开其余全部课程。
 
 ## Files
 
@@ -16,6 +16,9 @@ Two series: Color Words 颜色的语言 and Color Feelings 颜色的心情. The 
 - `feelings.js`, `feelings.css`: Color Feelings, with the free lessons in full
 - `feelings-locked.js`: Color Feelings lessons 4 to 8, encrypted (made by a private build tool, do not edit)
 - `feelings/`: watercolors for Color Feelings
+- `harmony.js`, `harmony.css`: Color Harmony, with the free lessons in full
+- `harmony-locked.js`: Color Harmony lessons 4 to 8, encrypted (made by a private build tool, do not edit)
+- `harmony/`: watercolors for Color Harmony
 - `chips.js`: Munsell chips as sRGB colors
 - `covers.js`: lesson pictures
 - `figs.js`: teaching pictures for the reading part
