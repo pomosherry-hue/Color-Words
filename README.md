@@ -19,6 +19,7 @@ Three series: Color Words 颜色的语言, Color Feelings 颜色的心情 and Co
 - `harmony.js`, `harmony.css`: Color Harmony, with the free lessons in full
 - `harmony-locked.js`: Color Harmony lessons 4 to 8, encrypted (made by a private build tool, do not edit)
 - `harmony/`: watercolors for Color Harmony
+- `voice.js`: the voice for word cards and lessons. It plays recordings from `voice/`, or the voice of the device
 - `chips.js`: Munsell chips as sRGB colors
 - `covers.js`: lesson pictures
 - `figs.js`: teaching pictures for the reading part
