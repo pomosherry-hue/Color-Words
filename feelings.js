@@ -110,7 +110,7 @@ const borders=()=>{const on=new Set(['#e4e4e4',...mine.filter(x=>x).map(X)]),r=$
 const fresh=()=>{mine=[0,0,0,0,0];sel=0;draw()};
 $('tray').onclick=e=>{const b=e.target.closest('[data-t]');if(b){sel=+b.dataset.t;draw();$('tray').children[sel].focus({preventScroll:true})}};
 $('pic').onclick=e=>{const b=e.target.closest('[data-a]');if(b){mine[+b.dataset.a]=L.g.tray[sel];draw()}};$('again').onclick=fresh;
-const open1=l=>{L=l;const n=LES.indexOf(l)+1;$('len').textContent=n+'. '+l.en;$('lzh').textContent=l.zh;$('gt').textContent=l.g.t;Object.assign(book,{p:l.P,i:0,k:-1,at:1});$('intro').innerHTML=lines(l.P[0],0);
+const open1=l=>{L=l;const n=LES.indexOf(l)+1;$('len').textContent=n+'. '+l.en;$('lzh').textContent=l.zh;$('gt').textContent=l.g.t;$('hint').textContent=l.g.hint||'';Object.assign(book,{p:l.P,i:0,k:-1,at:1});$('intro').innerHTML=lines(l.P[0],0);
 $('text').innerHTML=l.P.slice(1).map((x,j)=>`<article class="leaf" data-i="${j+1}"><div class="left"><div class="shot">${x.s}</div></div><div class="side"><h2 style="margin:0 0 4px 10px;font-size:17px">${j+1} ${l.step[j]}</h2>${lines(x,j+1)}</div></article>`).join('');
 $('lwords').innerHTML=l.W.map(w=>`<div class="word"><h3>${w[0]} <em>${w[3]}</em></h3><p class="m">${w[1]} <span class="zh">${w[2]}</span></p><p>${w[4]}</p><p class="zh">${w[5]}</p></div>`).join('');fresh();
 tabs(l)};

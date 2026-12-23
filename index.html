@@ -9,7 +9,7 @@
 <style>
 /* Picture-book look: sunny header, cream pages, white rounded cards, brown ink. Neutral gray only behind Munsell chips. One palette in both themes. */
 :root{color-scheme:light;--page:#fdf6e8;--bg:#fff;--sun:#f7cc5c;--ink:#38291b;--soft:#6d5a46;--line:#eee0c6;--red:#c23a2e;--btn:#38291b;--btnt:#ffdc7d;--gray:#c8c8c8;--ac:#df4a3c;--tint:#fde2d9}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 "Nunito","PingFang SC","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;overflow-x:clip}
 .band{padding:clamp(24px,4vw,52px) max(5vw,16px)}.in{max-width:1080px;margin:auto}
 h1{font-size:24px;line-height:1.15;margin:0 0 10px;font-weight:900}h2{font-size:20px;line-height:1.2;margin:0 0 12px;font-weight:900}h3{font-size:16px;margin:0 0 6px}
@@ -95,7 +95,7 @@ main#lesson .card>h2,main#lesson .sec>h2,main#lesson .row h2{display:flex;align-
 <div id="f-lt" class="big"><div class="row"><h1 id="f-len" tabindex="-1"></h1><span id="f-lzh"></span></div><div id="f-intro"></div></div>
 <section id="f-s-read"><div id="f-text"></div></section>
 <section id="f-s-words" hidden><div id="f-lwords" class="words"></div></section>
-<section id="f-s-play" hidden><div class="panel"><h2 id="f-gt"></h2><p>Tap a color, then tap a part of the picture. 先点一个颜色，再点图里的一个部分。</p><div id="f-pg"><div id="f-pic"></div><div><div id="f-tray" role="group" aria-label="Colors 颜色"></div><p id="f-res" aria-live="polite"></p><button id="f-again">Start again 重新开始</button></div></div></div></section>
+<section id="f-s-play" hidden><div class="panel"><h2 id="f-gt"></h2><p>Tap a color, then tap a part of the picture. 先点一个颜色，再点图里的一个部分。<span id="f-hint" style="display:block;font-weight:700"></span></p><div id="f-pg"><div id="f-pic"></div><div><div id="f-tray" role="group" aria-label="Colors 颜色"></div><p id="f-res" aria-live="polite"></p><button id="f-again">Start again 重新开始</button></div></div></div></section>
 <p class="note">Colors are Munsell chips calculated for the screen. Compare them with a printed chart. 色块按孟塞尔数据为屏幕计算，请对照印刷色卡。</p>
 </div></section></main>
 <section id="f-code" class="band" hidden><div class="card" style="max-width:560px;margin:0 auto;text-align:center"><h1 id="f-ct" style="font-size:22px"></h1><p style="margin-inline:auto">Calm, Romantic and Lively are free. One code opens all the lessons in both series. 平静、浪漫、活泼免费。一个兑换码打开两个系列的全部课程。</p>
